@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>ACT</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background-color: #D9C2A3;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+
+        /* ---------- NAV ---------- */
+        .nav-table {
+            width: 100%;
+            background-color: #8A6E53;
+        }
+        .nav-table th {
+            color: #F5EFE6;
+            font-size: medium;
+            padding: 14px 20px;
+        }
+        .nav-table th a {
+            color: #F5EFE6;
+            text-decoration: none;
+            letter-spacing: 1px;
+        }
+        .nav-table th a:hover {
+            text-decoration: underline;
+            opacity: 0.85;
+        }
+
+        /* ---------- HERO ---------- */
+        .hero {
+            width: 100%;
+            background-image: url('bg.jpg');
+            background-size: cover;
+            background-position: center;
+            padding: 80px 50px;
+            text-align: center;
+        }
+        .hero h4 {
+            color: #F5EFE6;
+            -webkit-text-stroke-color: #8A6E53;
+            -webkit-text-stroke-width: 1px;
+            font-size: 2.4rem;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.4);
+        }
+
+        /* ---------- SECTION HEADING ---------- */
+        .section-title {
+            color: #F5EFE6;
+            -webkit-text-stroke-color: #8A6E53;
+            -webkit-text-stroke-width: 1px;
+            font-family: sans-serif;
+            text-align: center;
+            margin: 40px 0 30px;
+            letter-spacing: 2px;
+        }
+
+        /* ---------- WHERE TO FIND US ---------- */
+        .find-us-section {
+            max-width: 960px;
+            margin: 0 auto 50px;
+            padding: 0 20px;
+        }
+
+        .store-cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+
+        .store-card {
+            background-color: #C4A882;
+            border: 2px solid #8A6E53;
+            border-radius: 6px;
+            padding: 24px 28px;
+            flex: 1 1 260px;
+            max-width: 300px;
+            text-align: center;
+            box-shadow: 3px 3px 10px rgba(0,0,0,0.15);
+        }
+
+        .store-card h3 {
+            color: #5C3D1E;
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .store-card p {
+            color: #4A3728;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        .store-card .hours {
+            margin-top: 12px;
+            font-style: italic;
+            color: #6B4F38;
+            font-size: 0.85rem;
+        }
+
+        /* ---------- MAP PLACEHOLDER ---------- */
+        .map-placeholder {
+            width: 100%;
+            height: 280px;
+            background-color: #C4A882;
+            border: 2px solid #8A6E53;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #5C3D1E;
+            font-size: 1rem;
+            letter-spacing: 1px;
+            margin-bottom: 50px;
+        }
+
+        /* ---------- CONTACT STRIP ---------- */
+        .contact-strip {
+            background-color: #8A6E53;
+            padding: 28px 20px;
+            text-align: center;
+        }
+        .contact-strip h2 {
+            color: #F5EFE6;
+            font-size: 1.3rem;
+            letter-spacing: 2px;
+            margin-bottom: 14px;
+        }
+        .contact-strip p {
+            color: #F5EFE6;
+            font-size: 0.9rem;
+            line-height: 1.8;
+        }
+        .contact-strip a {
+            color: #D9C2A3;
+        }
+
+        /* ---------- FOOTER ---------- */
+        footer {
+            background-color: #5C3D1E;
+            color: #D9C2A3;
+            text-align: center;
+            padding: 16px;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <table class="nav-table" border="0" width="100%" cellpadding="2" cellspacing="0">
+        <tr>
+            <th><a href="index.html">Home</a></th>
+            <th><a href="about.html">About</a></th>
+            <th><a href="products.html">Products</a></th>
+        </tr>
+    </table>
+
+    
+    <div class="hero">
+        <h4>OBX APPAREL &amp; ACCESSORIES</h4>
+    </div>
+
+
+    <h1 class="section-title">WHERE TO FIND US?</h1>
+
+    <div class="find-us-section">
+
+      
+        <div class="store-cards">
+
+            <div class="store-card" style="background-image: url('where.jpg'); background-size: cover; background-position: center;">
+                <h3 style="color: aliceblue; outline-color: #4A3728;">&#128205; Main Store <br> <br> <br> <br> <br></h3>
+                <p style="color: aliceblue;">1234 Beach Road<br>Kill Devil Hills, NC 27948<br>Outer Banks</p>
+            </div>
+
+            <div class="store-card" style="background-image: url('popup.jpg'); background-size: cover; background-position: center;"> <br>
+                <h3 style="color: #4A3728; outline-color: #4A3728;">&#128205; Pop-Up Shop</h3>
+                <p style="color: #4A3728;">567 Coastal Hwy<br>Nags Head, NC 27959<br>Near Jockey's Ridge</p>
+                
+            </div>
+
+            <div class="store-card " style="background-image: url('online.jpg'); background-size: cover; background-position: center;">
+                <h3 style="color: #4A3728;">&#128205; Online Store <br> <br> <br><br><br><br></h3>
+            </div>
+
+        </div>
+
+        <!-- Map placeholder — replace src with a real Google Maps embed -->
+         <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d147040.87458311595!2d-75.64759553628465!3d35.47521412758682!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89a45b3ca7736c71%3A0x1b77116175d236b3!2sOuter%20Banks!5e0!3m2!1sen!2sph!4v1772065276110!5m2!1sen!2sph" 
+         width="600" height="450" style="border:0; border-radius:6px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+     
+    </div>
+
+    <!-- CONTACT STRIP -->
+    <div class="contact-strip">
+        <h2>GET IN TOUCH</h2>
+        <p>
+            📞 &nbsp; (252) 555-0198 &nbsp;&nbsp;|&nbsp;&nbsp;
+            ✉️ &nbsp; <a href="mailto:info@obxapparel.com">info@obxapparel.com</a> &nbsp;&nbsp;|&nbsp;&nbsp;
+            📸 &nbsp; @OBXApparel
+        </p>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        &copy; 2026 OBX Apparel &amp; Accessories. All rights reserved.
+    </footer>
+
+</body>
+</html>

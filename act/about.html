@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>About – ACT | OBX Apparel & Accessories</title>
+    <style>
+        :root {
+            --sand:    #D9C2A3;
+            --brown:   #8A6E53;
+            --dark:    #5C3D1E;
+            --cream:   #F5EFE6;
+            --mid:     #C4A882;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background-color: var(--sand);
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+                         'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            color: var(--dark);
+        }
+
+        /* ── NAV ── */
+        nav {
+            background-color: var(--brown);
+            display: flex;
+            justify-content: space-around;
+            padding: 14px 0;
+        }
+        nav a {
+            color: var(--cream);
+            text-decoration: none;
+            font-size: 0.95rem;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            font-weight: bold;
+            transition: opacity .2s;
+        }
+        nav a:hover { opacity: .75; text-decoration: underline; }
+
+        /* ── HERO BANNER ── */
+        .hero {
+            width: 100%;
+            background-image: url('bg.jpg');
+            background-size: cover;
+            background-position: center;
+            padding: 70px 40px;
+            text-align: center;
+        }
+        .hero h1 {
+            color: var(--cream);
+            -webkit-text-stroke: 1px var(--brown);
+            font-size: 2.2rem;
+            font-family: Arial, Helvetica, sans-serif;
+            letter-spacing: 4px;
+            text-shadow: 2px 2px 8px rgba(0,0,0,.45);
+        }
+
+        /* ── SECTION WRAPPER ── */
+        .wrapper {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 50px 24px;
+        }
+
+        /* ── SECTION HEADING ── */
+        .section-title {
+            color: var(--cream);
+            -webkit-text-stroke: 1px var(--brown);
+            font-family: sans-serif;
+            letter-spacing: 2px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        /* ── STORY ── */
+        .story {
+            background-color: var(--mid);
+            border: 2px solid var(--brown);
+            border-radius: 8px;
+            padding: 36px 40px;
+            line-height: 1.85;
+            font-size: 0.97rem;
+            color: var(--dark);
+            box-shadow: 4px 4px 14px rgba(0,0,0,.12);
+            margin-bottom: 40px;
+        }
+        .story p { margin-bottom: 16px; }
+        .story p:last-child { margin-bottom: 0; }
+
+        /* ── VALUES CARDS ── */
+        .values-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin-bottom: 50px;
+        }
+        .value-card {
+            background-color: var(--cream);
+            border: 2px solid var(--brown);
+            border-radius: 8px;
+            padding: 26px 22px;
+            flex: 1 1 200px;
+            max-width: 220px;
+            text-align: center;
+            box-shadow: 3px 3px 10px rgba(0,0,0,.10);
+            transition: transform .2s, box-shadow .2s;
+        }
+        .value-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 5px 8px 18px rgba(0,0,0,.18);
+        }
+        .value-card .icon { font-size: 2rem; margin-bottom: 10px; }
+        .value-card h3 {
+            font-size: 0.9rem;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--dark);
+            margin-bottom: 8px;
+        }
+        .value-card p { font-size: 0.82rem; color: #5a3e2b; line-height: 1.6; }
+
+        /* ── TEAM ── */
+        .team-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            justify-content: center;
+            margin-bottom: 50px;
+        }
+        .team-card {
+            background-color: var(--mid);
+            border: 2px solid var(--brown);
+            border-radius: 8px;
+            padding: 24px 20px;
+            flex: 1 1 200px;
+            max-width: 220px;
+            text-align: center;
+            box-shadow: 3px 3px 10px rgba(0,0,0,.12);
+        }
+        .team-card .avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background-color: var(--brown);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin: 0 auto 14px;
+            border: 3px solid var(--cream);
+        }
+        .team-card h3 { font-size: 1rem; color: var(--dark); margin-bottom: 4px; }
+        .team-card p  { font-size: 0.8rem; color: #6B4F38; font-style: italic; }
+
+        /* ── CTA STRIP ── */
+        .cta {
+            background-color: var(--brown);
+            padding: 30px 20px;
+            text-align: center;
+        }
+        .cta p {
+            color: var(--cream);
+            font-size: 1rem;
+            letter-spacing: 1px;
+            margin-bottom: 16px;
+        }
+        .cta a {
+            display: inline-block;
+            background-color: var(--cream);
+            color: var(--dark);
+            text-decoration: none;
+            font-weight: bold;
+            padding: 12px 34px;
+            border-radius: 4px;
+            letter-spacing: 1.5px;
+            font-size: 0.9rem;
+            transition: background-color .2s, color .2s;
+        }
+        .cta a:hover { background-color: var(--dark); color: var(--cream); }
+
+        /* ── FOOTER ── */
+        footer {
+            background-color: var(--dark);
+            color: var(--sand);
+            text-align: center;
+            padding: 16px;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+    </nav>
+
+    <!-- HERO -->
+    <div class="hero">
+        <h1>ABOUT US</h1>
+    </div>
+
+    <div class="wrapper">
+
+        <!-- OUR STORY -->
+        <h2 class="section-title">OUR STORY</h2>
+        <div class="story">
+            <p>
+                Born from a love of the wind, water, and wide-open skies of the Outer Banks, <strong>OBX Apparel &amp; Accessories</strong>
+                started as a small beachside passion project in 2015. What began as hand-printed tees sold from a fold-out table at the
+                Nags Head Saturday market quickly grew into a beloved local brand recognized up and down the barrier islands.
+            </p>
+            <p>
+                Every piece we create is inspired by the landscape around us — the golden dunes of Jockey's Ridge, the silver light
+                bouncing off Currituck Sound, the wild horses of Corolla, and the salty air that rolls in off the Atlantic. We believe
+                clothing should tell a story, and ours is one of community, adventure, and deep respect for the coast.
+            </p>
+            <p>
+                Today, OBX Apparel serves locals, visitors, and ocean lovers across the country. Whether you're grabbing a souvenir hoodie,
+                a beach-ready hat, or a gift for someone special, you're taking a little piece of the Outer Banks home with you.
+            </p>
+        </div>
+
+        <!-- OUR VALUES -->
+        <h2 class="section-title">WHAT WE STAND FOR</h2>
+        <div class="values-grid">
+            <div class="value-card">
+                <div class="icon">🌊</div>
+                <h3>Coastal Roots</h3>
+                <p>Every design is inspired by the OBX landscape and the people who call it home.</p>
+            </div>
+            <div class="value-card">
+                <div class="icon">♻️</div>
+                <h3>Sustainability</h3>
+                <p>We use eco-friendly inks and responsibly sourced fabrics to protect the coast we love.</p>
+            </div>
+            <div class="value-card">
+                <div class="icon">🤝</div>
+                <h3>Community First</h3>
+                <p>Locally owned and proud of it. A portion of every sale supports OBX beach clean-ups.</p>
+            </div>
+            <div class="value-card">
+                <div class="icon">✨</div>
+                <h3>Quality Craft</h3>
+                <p>Premium materials and careful printing so your gear lasts season after season.</p>
+            </div>
+        </div>
+
+        <!-- MEET THE TEAM -->
+        <h2 class="section-title">MEET THE TEAM</h2>
+        <div class="team-grid">
+            <div class="team-card">
+                <div class="avatar "></div>
+                <h3>John B</h3>
+                <p>Founder &amp; Creative Director</p>
+            </div>
+            <div class="team-card">
+                <div class="avatar"></div>
+                <h3>JJ</h3>
+                <p>Head of Design</p>
+            </div>
+            <div class="team-card">
+                <div class="avatar"></div>
+                <h3>Pope</h3>
+                <p>Store Manager</p>
+            </div>
+            <div class="team-card">
+                <div class="avatar"> </div>
+                <h3>Kie</h3>
+                <p>Online &amp; Fulfillment</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- CTA -->
+    <div class="cta">
+        <p>Ready to wear the OBX spirit? Check out our latest collection.</p>
+        <a href="products.html">SHOP PRODUCTS</a>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        &copy; 2026 OBX Apparel &amp; Accessories. All rights reserved.
+    </footer>
+
+</body>
+</html>
